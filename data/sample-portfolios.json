@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-02",
+    "generated": "2026-12-03",
     "refresh_frequency": "weekly",
     "universe_version": "1.0.0",
     "universe_count": 500,
@@ -1544,116 +1544,109 @@
       "min_recommended_tier": 5000,
       "tickers": [
         {
+          "ticker": "IBE.MC",
+          "name": "Iberdrola S.A.",
+          "sector": "Utilities",
+          "region": "EU",
+          "weight": 0.1344
+        },
+        {
           "ticker": "V",
           "name": "Visa Inc.",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.1353
+          "weight": 0.1331
         },
         {
           "ticker": "LIN",
           "name": "Linde plc",
           "sector": "Materials",
           "region": "EU",
-          "weight": 0.1353
-        },
-        {
-          "ticker": "IBE.MC",
-          "name": "Iberdrola S.A.",
-          "sector": "Utilities",
-          "region": "EU",
-          "weight": 0.1353
-        },
-        {
-          "ticker": "AAPL",
-          "name": "Apple Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0.1256
-        },
-        {
-          "ticker": "XOM",
-          "name": "Exxon Mobil Corporation",
-          "sector": "Energy",
-          "region": "US",
-          "weight": 0.0866
-        },
-        {
-          "ticker": "2222.SR",
-          "name": "Saudi Arabian Oil Co. (Aramco)",
-          "sector": "Energy",
-          "region": "EM",
-          "weight": 0.0866
-        },
-        {
-          "ticker": "005930.KS",
-          "name": "Samsung Electronics Co. Ltd.",
-          "sector": "Information Technology",
-          "region": "APAC",
-          "weight": 0.0659
-        },
-        {
-          "ticker": "RHHBY",
-          "name": "Roche Holding AG (ADR)",
-          "sector": "Health Care",
-          "region": "EU",
-          "weight": 0.0585
-        },
-        {
-          "ticker": "SHEL",
-          "name": "Shell plc (ADR)",
-          "sector": "Energy",
-          "region": "EU",
-          "weight": 0.0522
-        },
-        {
-          "ticker": "WMT",
-          "name": "Walmart Inc.",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.028
+          "weight": 0.1313
         },
         {
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway Inc. Class B",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.0247
+          "weight": 0.0908
         },
         {
-          "ticker": "TSM",
-          "name": "Taiwan Semiconductor Mfg. (ADR)",
+          "ticker": "XOM",
+          "name": "Exxon Mobil Corporation",
+          "sector": "Energy",
+          "region": "US",
+          "weight": 0.0882
+        },
+        {
+          "ticker": "2222.SR",
+          "name": "Saudi Arabian Oil Co. (Aramco)",
+          "sector": "Energy",
+          "region": "EM",
+          "weight": 0.0882
+        },
+        {
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.0835
+        },
+        {
+          "ticker": "005930.KS",
+          "name": "Samsung Electronics Co. Ltd.",
           "sector": "Information Technology",
           "region": "APAC",
-          "weight": 0.0186
-        },
-        {
-          "ticker": "PG",
-          "name": "The Procter & Gamble Company",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0168
-        },
-        {
-          "ticker": "COST",
-          "name": "Costco Wholesale Corporation",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0123
+          "weight": 0.0595
         },
         {
           "ticker": "LLY",
           "name": "Eli Lilly and Company",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.0096
+          "weight": 0.0476
+        },
+        {
+          "ticker": "SHEL",
+          "name": "Shell plc (ADR)",
+          "sector": "Energy",
+          "region": "EU",
+          "weight": 0.0475
+        },
+        {
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor Mfg. (ADR)",
+          "sector": "Information Technology",
+          "region": "APAC",
+          "weight": 0.0347
+        },
+        {
+          "ticker": "PG",
+          "name": "The Procter & Gamble Company",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.0284
+        },
+        {
+          "ticker": "COST",
+          "name": "Costco Wholesale Corporation",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.0161
         },
         {
           "ticker": "AMZN",
           "name": "Amazon.com Inc.",
           "sector": "Consumer Discretionary",
           "region": "US",
-          "weight": 0.0088
+          "weight": 0.0096
+        },
+        {
+          "ticker": "RHHBY",
+          "name": "Roche Holding AG (ADR)",
+          "sector": "Health Care",
+          "region": "EU",
+          "weight": 0.0071
         },
         {
           "ticker": "MSFT",
@@ -1682,20 +1675,27 @@
           "sector": "Health Care",
           "region": "US",
           "weight": 0
+        },
+        {
+          "ticker": "NVO",
+          "name": "Novo Nordisk A/S (ADR)",
+          "sector": "Health Care",
+          "region": "EU",
+          "weight": 0
         }
       ],
       "stats": {
-        "expected_return": 0.3591,
-        "volatility": 0.0994,
-        "sharpe": 3.16,
-        "max_drawdown": -0.199,
-        "beta": 0.55
+        "expected_return": 0.3707,
+        "volatility": 0.0981,
+        "sharpe": 3.321,
+        "max_drawdown": -0.196,
+        "beta": 0.54
       },
       "region_split": {
-        "US": 0.4476,
-        "EU": 0.3812,
-        "APAC": 0.0846,
-        "EM": 0.0866
+        "US": 0.4973,
+        "EU": 0.3203,
+        "APAC": 0.0942,
+        "EM": 0.0882
       }
     },
     "value": {
@@ -1717,152 +1717,152 @@
           "name": "The Coca-Cola Company",
           "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.1332
-        },
-        {
-          "ticker": "CB",
-          "name": "Chubb Limited",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.1074
-        },
-        {
-          "ticker": "TD",
-          "name": "Toronto-Dominion Bank",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.1074
+          "weight": 0.1364
         },
         {
           "ticker": "WMB",
           "name": "The Williams Companies Inc.",
           "sector": "Energy",
           "region": "US",
-          "weight": 0.0889
+          "weight": 0.1113
         },
         {
-          "ticker": "HSY",
-          "name": "The Hershey Company",
-          "sector": "Consumer Staples",
+          "ticker": "CB",
+          "name": "Chubb Limited",
+          "sector": "Financials",
           "region": "US",
-          "weight": 0.0742
+          "weight": 0.109
+        },
+        {
+          "ticker": "TD",
+          "name": "Toronto-Dominion Bank",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.109
         },
         {
           "ticker": "REP.MC",
           "name": "Repsol S.A.",
           "sector": "Energy",
           "region": "EU",
-          "weight": 0.0689
+          "weight": 0.0875
         },
         {
-          "ticker": "UBS",
-          "name": "UBS Group AG",
-          "sector": "Financials",
-          "region": "EU",
-          "weight": 0.0684
+          "ticker": "KMB",
+          "name": "Kimberly-Clark Corporation",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.067
         },
         {
           "ticker": "CF",
           "name": "CF Industries Holdings Inc.",
           "sector": "Materials",
           "region": "US",
-          "weight": 0.051
+          "weight": 0.0545
         },
         {
-          "ticker": "EOG",
-          "name": "EOG Resources Inc.",
-          "sector": "Energy",
-          "region": "US",
-          "weight": 0.0433
+          "ticker": "UBS",
+          "name": "UBS Group AG",
+          "sector": "Financials",
+          "region": "EU",
+          "weight": 0.0541
         },
         {
           "ticker": "ECL",
           "name": "Ecolab Inc.",
           "sector": "Materials",
           "region": "US",
-          "weight": 0.0424
-        },
-        {
-          "ticker": "MS",
-          "name": "Morgan Stanley",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.0356
-        },
-        {
-          "ticker": "DD",
-          "name": "DuPont de Nemours Inc.",
-          "sector": "Materials",
-          "region": "US",
-          "weight": 0.0324
-        },
-        {
-          "ticker": "AXP",
-          "name": "American Express Company",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.0246
+          "weight": 0.0423
         },
         {
           "ticker": "SCHW",
           "name": "The Charles Schwab Corporation",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.0228
+          "weight": 0.0325
         },
         {
-          "ticker": "TTE",
-          "name": "TotalEnergies SE (ADR)",
-          "sector": "Energy",
-          "region": "EU",
-          "weight": 0.0183
-        },
-        {
-          "ticker": "KR",
-          "name": "The Kroger Co.",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0176
-        },
-        {
-          "ticker": "SPGI",
-          "name": "S&P Global Inc.",
+          "ticker": "AXP",
+          "name": "American Express Company",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.0168
+          "weight": 0.0267
         },
         {
-          "ticker": "CL",
-          "name": "Colgate-Palmolive Company",
-          "sector": "Consumer Staples",
+          "ticker": "MS",
+          "name": "Morgan Stanley",
+          "sector": "Financials",
           "region": "US",
-          "weight": 0.0165
+          "weight": 0.0242
         },
         {
           "ticker": "ALB",
           "name": "Albemarle Corporation",
           "sector": "Materials",
           "region": "US",
-          "weight": 0.0153
+          "weight": 0.0226
+        },
+        {
+          "ticker": "GS",
+          "name": "The Goldman Sachs Group Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0224
+        },
+        {
+          "ticker": "OXY",
+          "name": "Occidental Petroleum Corporation",
+          "sector": "Energy",
+          "region": "US",
+          "weight": 0.0199
+        },
+        {
+          "ticker": "MDLZ",
+          "name": "Mondelez International Inc.",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.0176
         },
         {
           "ticker": "MO",
           "name": "Altria Group Inc.",
           "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.0151
+          "weight": 0.0163
+        },
+        {
+          "ticker": "KR",
+          "name": "The Kroger Co.",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.016
+        },
+        {
+          "ticker": "SPGI",
+          "name": "S&P Global Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0155
+        },
+        {
+          "ticker": "GIS",
+          "name": "General Mills Inc.",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.0152
         }
       ],
       "stats": {
-        "expected_return": 0.2381,
-        "volatility": 0.0946,
-        "sharpe": 2.04,
-        "max_drawdown": -0.189,
+        "expected_return": 0.2275,
+        "volatility": 0.0955,
+        "sharpe": 1.912,
+        "max_drawdown": -0.191,
         "beta": 0.53
       },
       "region_split": {
-        "US": 0.8444,
-        "EU": 0.1556,
+        "US": 0.8584,
+        "EU": 0.1416,
         "APAC": 0,
         "EM": 0
       }
