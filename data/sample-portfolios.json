@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-07",
+    "generated": "2026-12-08",
     "refresh_frequency": "weekly",
     "universe_version": "1.0.0",
     "universe_count": 500,
@@ -702,70 +702,84 @@
           "name": "Apple Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.1234
-        },
-        {
-          "ticker": "TXN",
-          "name": "Texas Instruments Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0.1234
+          "weight": 0.1713
         },
         {
           "ticker": "MU",
           "name": "Micron Technology Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.1234
-        },
-        {
-          "ticker": "DIS",
-          "name": "The Walt Disney Company",
-          "sector": "Communication Services",
-          "region": "US",
-          "weight": 0.1171
-        },
-        {
-          "ticker": "VZ",
-          "name": "Verizon Communications Inc.",
-          "sector": "Communication Services",
-          "region": "US",
-          "weight": 0.1171
-        },
-        {
-          "ticker": "TLSNY",
-          "name": "Telia Company AB (ADR)",
-          "sector": "Communication Services",
-          "region": "EU",
-          "weight": 0.1171
-        },
-        {
-          "ticker": "PUBGY",
-          "name": "Publicis Groupe SA (ADR)",
-          "sector": "Communication Services",
-          "region": "EU",
-          "weight": 0.1171
+          "weight": 0.1713
         },
         {
           "ticker": "005930.KS",
           "name": "Samsung Electronics Co. Ltd.",
           "sector": "Information Technology",
           "region": "APAC",
-          "weight": 0.0896
+          "weight": 0.1108
+        },
+        {
+          "ticker": "DIS",
+          "name": "The Walt Disney Company",
+          "sector": "Communication Services",
+          "region": "US",
+          "weight": 0.0925
+        },
+        {
+          "ticker": "VZ",
+          "name": "Verizon Communications Inc.",
+          "sector": "Communication Services",
+          "region": "US",
+          "weight": 0.0925
+        },
+        {
+          "ticker": "AMX",
+          "name": "América Móvil S.A.B. de C.V. (ADR)",
+          "sector": "Communication Services",
+          "region": "EM",
+          "weight": 0.0925
+        },
+        {
+          "ticker": "TLSNY",
+          "name": "Telia Company AB (ADR)",
+          "sector": "Communication Services",
+          "region": "EU",
+          "weight": 0.0925
+        },
+        {
+          "ticker": "PUBGY",
+          "name": "Publicis Groupe SA (ADR)",
+          "sector": "Communication Services",
+          "region": "EU",
+          "weight": 0.0925
+        },
+        {
+          "ticker": "TXN",
+          "name": "Texas Instruments Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.0389
+        },
+        {
+          "ticker": "SPOT",
+          "name": "Spotify Technology S.A.",
+          "sector": "Communication Services",
+          "region": "EU",
+          "weight": 0.0325
         },
         {
           "ticker": "ACN",
           "name": "Accenture plc",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0402
+          "weight": 0.0077
         },
         {
-          "ticker": "KDDIY",
-          "name": "KDDI Corporation (ADR)",
+          "ticker": "CMCSA",
+          "name": "Comcast Corporation",
           "sector": "Communication Services",
-          "region": "APAC",
-          "weight": 0.0317
+          "region": "US",
+          "weight": 0.0049
         },
         {
           "ticker": "MSFT",
@@ -822,34 +836,20 @@
           "sector": "Information Technology",
           "region": "US",
           "weight": 0
-        },
-        {
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0
-        },
-        {
-          "ticker": "QCOM",
-          "name": "Qualcomm Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0
         }
       ],
       "stats": {
-        "expected_return": 0.4221,
-        "volatility": 0.1935,
-        "sharpe": 1.949,
-        "max_drawdown": -0.387,
-        "beta": 1.08
+        "expected_return": 0.4161,
+        "volatility": 0.2213,
+        "sharpe": 1.677,
+        "max_drawdown": -0.443,
+        "beta": 1.23
       },
       "region_split": {
-        "US": 0.6446,
-        "EU": 0.2342,
-        "APAC": 0.1213,
-        "EM": 0
+        "US": 0.5791,
+        "EU": 0.2176,
+        "APAC": 0.1108,
+        "EM": 0.0925
       }
     },
     "healthcare": {
@@ -867,46 +867,60 @@
       "min_recommended_tier": 3000,
       "tickers": [
         {
-          "ticker": "ABBV",
-          "name": "AbbVie Inc.",
+          "ticker": "JNJ",
+          "name": "Johnson & Johnson",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1667
+          "weight": 0.125
         },
         {
-          "ticker": "MRK",
-          "name": "Merck & Co. Inc.",
+          "ticker": "AMGN",
+          "name": "Amgen Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1667
+          "weight": 0.125
+        },
+        {
+          "ticker": "GILD",
+          "name": "Gilead Sciences Inc.",
+          "sector": "Health Care",
+          "region": "US",
+          "weight": 0.125
         },
         {
           "ticker": "BAYRY",
           "name": "Bayer AG (ADR)",
           "sector": "Health Care",
           "region": "EU",
-          "weight": 0.1667
+          "weight": 0.125
         },
         {
           "ticker": "TAK",
           "name": "Takeda Pharmaceutical Company Ltd. (ADR)",
           "sector": "Health Care",
           "region": "APAC",
-          "weight": 0.1667
+          "weight": 0.125
         },
         {
-          "ticker": "DXCM",
-          "name": "DexCom Inc.",
+          "ticker": "SAUHF",
+          "name": "Straumann Holding AG (ADR)",
           "sector": "Health Care",
-          "region": "US",
-          "weight": 0.1667
+          "region": "EU",
+          "weight": 0.125
         },
         {
-          "ticker": "BIIB",
-          "name": "Biogen Inc.",
+          "ticker": "REGN",
+          "name": "Regeneron Pharmaceuticals Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1667
+          "weight": 0.125
+        },
+        {
+          "ticker": "CVS",
+          "name": "CVS Health Corporation",
+          "sector": "Health Care",
+          "region": "US",
+          "weight": 0.125
         },
         {
           "ticker": "LLY",
@@ -923,22 +937,8 @@
           "weight": 0
         },
         {
-          "ticker": "PFE",
-          "name": "Pfizer Inc.",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0
-        },
-        {
-          "ticker": "TMO",
-          "name": "Thermo Fisher Scientific Inc.",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0
-        },
-        {
-          "ticker": "ABT",
-          "name": "Abbott Laboratories",
+          "ticker": "ABBV",
+          "name": "AbbVie Inc.",
           "sector": "Health Care",
           "region": "US",
           "weight": 0
@@ -951,17 +951,24 @@
           "weight": 0
         },
         {
-          "ticker": "MDT",
-          "name": "Medtronic plc",
+          "ticker": "SYK",
+          "name": "Stryker Corporation",
           "sector": "Health Care",
           "region": "US",
           "weight": 0
         },
         {
-          "ticker": "NVO",
-          "name": "Novo Nordisk A/S (ADR)",
+          "ticker": "BSX",
+          "name": "Boston Scientific Corporation",
           "sector": "Health Care",
-          "region": "EU",
+          "region": "US",
+          "weight": 0
+        },
+        {
+          "ticker": "MDT",
+          "name": "Medtronic plc",
+          "sector": "Health Care",
+          "region": "US",
           "weight": 0
         },
         {
@@ -993,31 +1000,24 @@
           "weight": 0
         },
         {
-          "ticker": "SAUHF",
-          "name": "Straumann Holding AG (ADR)",
+          "ticker": "RDY",
+          "name": "Dr. Reddy's Laboratories Ltd. (ADR)",
           "sector": "Health Care",
-          "region": "EU",
-          "weight": 0
-        },
-        {
-          "ticker": "CSLLY",
-          "name": "CSL Limited (ADR)",
-          "sector": "Health Care",
-          "region": "APAC",
+          "region": "EM",
           "weight": 0
         }
       ],
       "stats": {
-        "expected_return": 0.3673,
-        "volatility": 0.1892,
-        "sharpe": 1.704,
-        "max_drawdown": -0.378,
-        "beta": 1.05
+        "expected_return": 0.3433,
+        "volatility": 0.1698,
+        "sharpe": 1.757,
+        "max_drawdown": -0.34,
+        "beta": 0.94
       },
       "region_split": {
-        "US": 0.6667,
-        "EU": 0.1667,
-        "APAC": 0.1667,
+        "US": 0.625,
+        "EU": 0.25,
+        "APAC": 0.125,
         "EM": 0
       }
     },
@@ -1036,65 +1036,65 @@
       "min_recommended_tier": 3000,
       "tickers": [
         {
-          "ticker": "XOM",
-          "name": "Exxon Mobil Corporation",
-          "sector": "Energy",
+          "ticker": "ETR",
+          "name": "Entergy Corporation",
+          "sector": "Utilities",
           "region": "US",
           "weight": 0.2
         },
         {
-          "ticker": "COP",
-          "name": "ConocoPhillips",
-          "sector": "Energy",
+          "ticker": "AWK",
+          "name": "American Water Works Company Inc.",
+          "sector": "Utilities",
           "region": "US",
           "weight": 0.2
         },
         {
-          "ticker": "EOG",
-          "name": "EOG Resources Inc.",
-          "sector": "Energy",
+          "ticker": "WEC",
+          "name": "WEC Energy Group Inc.",
+          "sector": "Utilities",
           "region": "US",
           "weight": 0.2
         },
         {
-          "ticker": "MPC",
-          "name": "Marathon Petroleum Corporation",
-          "sector": "Energy",
-          "region": "US",
+          "ticker": "NGG",
+          "name": "National Grid plc (ADR)",
+          "sector": "Utilities",
+          "region": "EU",
           "weight": 0.2
         },
         {
-          "ticker": "VLO",
-          "name": "Valero Energy Corporation",
-          "sector": "Energy",
-          "region": "US",
+          "ticker": "IBE.MC",
+          "name": "Iberdrola S.A.",
+          "sector": "Utilities",
+          "region": "EU",
           "weight": 0.2
         },
         {
-          "ticker": "OXY",
-          "name": "Occidental Petroleum Corporation",
-          "sector": "Energy",
+          "ticker": "XEL",
+          "name": "Xcel Energy Inc.",
+          "sector": "Utilities",
           "region": "US",
           "weight": 0
         },
         {
-          "ticker": "WMB",
-          "name": "The Williams Companies Inc.",
-          "sector": "Energy",
+          "ticker": "PEG",
+          "name": "Public Service Enterprise Group Inc.",
+          "sector": "Utilities",
           "region": "US",
           "weight": 0
         }
       ],
       "stats": {
-        "expected_return": 0.5006,
-        "volatility": 0.2851,
-        "sharpe": 1.598,
-        "max_drawdown": -0.57,
-        "beta": 1.58
+        "expected_return": 0.1986,
+        "volatility": 0.1453,
+        "sharpe": 1.057,
+        "max_drawdown": -0.291,
+        "beta": 0.81
       },
       "region_split": {
-        "US": 1,
-        "EU": 0,
+        "US": 0.6,
+        "EU": 0.4,
         "APAC": 0,
         "EM": 0
       }
