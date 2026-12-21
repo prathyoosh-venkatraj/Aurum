@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-18",
+    "generated": "2026-12-21",
     "refresh_frequency": "weekly",
     "universe_version": "1.0.0",
     "universe_count": 500,
@@ -26,91 +26,91 @@
           "name": "AbbVie Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1177
-        },
-        {
-          "ticker": "V",
-          "name": "Visa Inc.",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.116
-        },
-        {
-          "ticker": "CB",
-          "name": "Chubb Limited",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.116
-        },
-        {
-          "ticker": "MU",
-          "name": "Micron Technology Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0.1082
+          "weight": 0.127
         },
         {
           "ticker": "JNJ",
           "name": "Johnson & Johnson",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1001
+          "weight": 0.1246
         },
         {
-          "ticker": "AMGN",
-          "name": "Amgen Inc.",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0.0882
-        },
-        {
-          "ticker": "MRK",
-          "name": "Merck & Co. Inc.",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0.0779
-        },
-        {
-          "ticker": "ICE",
-          "name": "Intercontinental Exchange Inc.",
+          "ticker": "CB",
+          "name": "Chubb Limited",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.0769
+          "weight": 0.1097
+        },
+        {
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.1076
         },
         {
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway Inc. Class B",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.075
+          "weight": 0.1062
         },
         {
-          "ticker": "005930.KS",
-          "name": "Samsung Electronics Co. Ltd.",
-          "sector": "Information Technology",
-          "region": "APAC",
-          "weight": 0.0488
-        },
-        {
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices Inc.",
-          "sector": "Information Technology",
+          "ticker": "AMGN",
+          "name": "Amgen Inc.",
+          "sector": "Health Care",
           "region": "US",
-          "weight": 0.0464
+          "weight": 0.0843
         },
         {
           "ticker": "AAPL",
           "name": "Apple Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0243
+          "weight": 0.0829
+        },
+        {
+          "ticker": "MU",
+          "name": "Micron Technology Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.0792
+        },
+        {
+          "ticker": "005930.KS",
+          "name": "Samsung Electronics Co. Ltd.",
+          "sector": "Information Technology",
+          "region": "APAC",
+          "weight": 0.0551
+        },
+        {
+          "ticker": "ICE",
+          "name": "Intercontinental Exchange Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0469
+        },
+        {
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.0404
         },
         {
           "ticker": "TXN",
           "name": "Texas Instruments Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0044
+          "weight": 0.0234
+        },
+        {
+          "ticker": "MRK",
+          "name": "Merck & Co. Inc.",
+          "sector": "Health Care",
+          "region": "US",
+          "weight": 0.0126
         },
         {
           "ticker": "MSFT",
@@ -163,16 +163,16 @@
         }
       ],
       "stats": {
-        "expected_return": 0.4072,
-        "volatility": 0.158,
-        "sharpe": 2.293,
-        "max_drawdown": -0.316,
-        "beta": 0.88
+        "expected_return": 0.3538,
+        "volatility": 0.143,
+        "sharpe": 2.16,
+        "max_drawdown": -0.286,
+        "beta": 0.79
       },
       "region_split": {
-        "US": 0.9512,
+        "US": 0.9449,
         "EU": 0,
-        "APAC": 0.0488,
+        "APAC": 0.0551,
         "EM": 0
       }
     },
@@ -191,157 +191,157 @@
       "min_recommended_tier": 2000,
       "tickers": [
         {
-          "ticker": "KO",
-          "name": "The Coca-Cola Company",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.12
-        },
-        {
           "ticker": "COST",
           "name": "Costco Wholesale Corporation",
           "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.12
-        },
-        {
-          "ticker": "O",
-          "name": "Realty Income Corporation",
-          "sector": "Real Estate",
-          "region": "US",
-          "weight": 0.12
-        },
-        {
-          "ticker": "VZ",
-          "name": "Verizon Communications Inc.",
-          "sector": "Communication Services",
-          "region": "US",
-          "weight": 0.1009
-        },
-        {
-          "ticker": "TMO",
-          "name": "Thermo Fisher Scientific Inc.",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0.0971
+          "weight": 0.1203
         },
         {
           "ticker": "PFE",
           "name": "Pfizer Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.0721
-        },
-        {
-          "ticker": "JNJ",
-          "name": "Johnson & Johnson",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0.0619
-        },
-        {
-          "ticker": "TTWO",
-          "name": "Take-Two Interactive Software Inc.",
-          "sector": "Communication Services",
-          "region": "US",
-          "weight": 0.056
+          "weight": 0.0847
         },
         {
           "ticker": "PLD",
           "name": "Prologis Inc.",
           "sector": "Real Estate",
           "region": "US",
-          "weight": 0.0555
+          "weight": 0.0838
         },
         {
-          "ticker": "META",
-          "name": "Meta Platforms Inc.",
-          "sector": "Communication Services",
-          "region": "US",
-          "weight": 0.055
-        },
-        {
-          "ticker": "TCEHY",
-          "name": "Tencent Holdings Ltd. (OTC ADR)",
-          "sector": "Communication Services",
-          "region": "APAC",
-          "weight": 0.0548
-        },
-        {
-          "ticker": "NSRGY",
-          "name": "Nestlé S.A. (OTC ADR)",
-          "sector": "Consumer Staples",
-          "region": "EU",
-          "weight": 0.0376
-        },
-        {
-          "ticker": "UNH",
-          "name": "UnitedHealth Group Inc.",
+          "ticker": "TMO",
+          "name": "Thermo Fisher Scientific Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.0349
+          "weight": 0.0837
         },
         {
-          "ticker": "BSX",
-          "name": "Boston Scientific Corporation",
-          "sector": "Health Care",
+          "ticker": "T",
+          "name": "AT&T Inc.",
+          "sector": "Communication Services",
           "region": "US",
-          "weight": 0.0045
+          "weight": 0.0824
         },
         {
           "ticker": "SPG",
           "name": "Simon Property Group Inc.",
           "sector": "Real Estate",
           "region": "US",
-          "weight": 0.0041
+          "weight": 0.0673
         },
         {
-          "ticker": "CCI",
-          "name": "Crown Castle Inc.",
-          "sector": "Real Estate",
-          "region": "US",
-          "weight": 0.0036
-        },
-        {
-          "ticker": "KR",
-          "name": "The Kroger Co.",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0019
-        },
-        {
-          "ticker": "LLY",
-          "name": "Eli Lilly and Company",
+          "ticker": "JNJ",
+          "name": "Johnson & Johnson",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0
+          "weight": 0.0667
+        },
+        {
+          "ticker": "GOOGL",
+          "name": "Alphabet Inc. Class A",
+          "sector": "Communication Services",
+          "region": "US",
+          "weight": 0.0644
+        },
+        {
+          "ticker": "PEP",
+          "name": "PepsiCo Inc.",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.0501
+        },
+        {
+          "ticker": "TCEHY",
+          "name": "Tencent Holdings Ltd. (OTC ADR)",
+          "sector": "Communication Services",
+          "region": "APAC",
+          "weight": 0.0448
+        },
+        {
+          "ticker": "TTWO",
+          "name": "Take-Two Interactive Software Inc.",
+          "sector": "Communication Services",
+          "region": "US",
+          "weight": 0.0446
+        },
+        {
+          "ticker": "VICI",
+          "name": "VICI Properties Inc.",
+          "sector": "Real Estate",
+          "region": "US",
+          "weight": 0.0337
+        },
+        {
+          "ticker": "UNH",
+          "name": "UnitedHealth Group Inc.",
+          "sector": "Health Care",
+          "region": "US",
+          "weight": 0.0324
         },
         {
           "ticker": "ABBV",
           "name": "AbbVie Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0
+          "weight": 0.0318
         },
         {
-          "ticker": "MRK",
-          "name": "Merck & Co. Inc.",
+          "ticker": "META",
+          "name": "Meta Platforms Inc.",
+          "sector": "Communication Services",
+          "region": "US",
+          "weight": 0.0312
+        },
+        {
+          "ticker": "PG",
+          "name": "The Procter & Gamble Company",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.0257
+        },
+        {
+          "ticker": "AMT",
+          "name": "American Tower Corporation",
+          "sector": "Real Estate",
+          "region": "US",
+          "weight": 0.02
+        },
+        {
+          "ticker": "PM",
+          "name": "Philip Morris International Inc.",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.0181
+        },
+        {
+          "ticker": "BSX",
+          "name": "Boston Scientific Corporation",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0
+          "weight": 0.0077
+        },
+        {
+          "ticker": "HSY",
+          "name": "The Hershey Company",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.0066
         }
       ],
       "stats": {
-        "expected_return": 0.107,
-        "volatility": 0.1138,
-        "sharpe": 0.545,
-        "max_drawdown": -0.228,
-        "beta": 0.63
+        "expected_return": 0.0662,
+        "volatility": 0.1181,
+        "sharpe": 0.18,
+        "max_drawdown": -0.236,
+        "beta": 0.66
       },
       "region_split": {
-        "US": 0.9076,
-        "EU": 0.0376,
-        "APAC": 0.0548,
+        "US": 0.9552,
+        "EU": 0,
+        "APAC": 0.0448,
         "EM": 0
       }
     },
@@ -360,95 +360,95 @@
       "min_recommended_tier": 3000,
       "tickers": [
         {
-          "ticker": "MU",
-          "name": "Micron Technology Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0.1387
-        },
-        {
           "ticker": "ABBV",
           "name": "AbbVie Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1077
-        },
-        {
-          "ticker": "V",
-          "name": "Visa Inc.",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.1062
-        },
-        {
-          "ticker": "CB",
-          "name": "Chubb Limited",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.1062
+          "weight": 0.1215
         },
         {
           "ticker": "JNJ",
           "name": "Johnson & Johnson",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.0916
+          "weight": 0.1191
         },
         {
-          "ticker": "AMGN",
-          "name": "Amgen Inc.",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0.0807
-        },
-        {
-          "ticker": "MRK",
-          "name": "Merck & Co. Inc.",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0.0712
-        },
-        {
-          "ticker": "ICE",
-          "name": "Intercontinental Exchange Inc.",
+          "ticker": "CB",
+          "name": "Chubb Limited",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.0703
-        },
-        {
-          "ticker": "BRK-B",
-          "name": "Berkshire Hathaway Inc. Class B",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.0686
-        },
-        {
-          "ticker": "005930.KS",
-          "name": "Samsung Electronics Co. Ltd.",
-          "sector": "Information Technology",
-          "region": "APAC",
-          "weight": 0.0625
-        },
-        {
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0.0594
+          "weight": 0.0987
         },
         {
           "ticker": "AAPL",
           "name": "Apple Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0311
+          "weight": 0.0983
+        },
+        {
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0968
+        },
+        {
+          "ticker": "BRK-B",
+          "name": "Berkshire Hathaway Inc. Class B",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0956
+        },
+        {
+          "ticker": "MU",
+          "name": "Micron Technology Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.0939
+        },
+        {
+          "ticker": "AMGN",
+          "name": "Amgen Inc.",
+          "sector": "Health Care",
+          "region": "US",
+          "weight": 0.0806
+        },
+        {
+          "ticker": "005930.KS",
+          "name": "Samsung Electronics Co. Ltd.",
+          "sector": "Information Technology",
+          "region": "APAC",
+          "weight": 0.0654
+        },
+        {
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.0479
+        },
+        {
+          "ticker": "ICE",
+          "name": "Intercontinental Exchange Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0422
         },
         {
           "ticker": "TXN",
           "name": "Texas Instruments Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0057
+          "weight": 0.0278
+        },
+        {
+          "ticker": "MRK",
+          "name": "Merck & Co. Inc.",
+          "sector": "Health Care",
+          "region": "US",
+          "weight": 0.0121
         },
         {
           "ticker": "MSFT",
@@ -501,16 +501,16 @@
         }
       ],
       "stats": {
-        "expected_return": 0.4545,
-        "volatility": 0.186,
-        "sharpe": 2.202,
-        "max_drawdown": -0.372,
-        "beta": 1.03
+        "expected_return": 0.3788,
+        "volatility": 0.1577,
+        "sharpe": 2.117,
+        "max_drawdown": -0.315,
+        "beta": 0.88
       },
       "region_split": {
-        "US": 0.9375,
+        "US": 0.9346,
         "EU": 0,
-        "APAC": 0.0625,
+        "APAC": 0.0654,
         "EM": 0
       }
     },
@@ -529,46 +529,39 @@
       "min_recommended_tier": 1000,
       "tickers": [
         {
-          "ticker": "INTC",
-          "name": "Intel Corporation",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0.3226
-        },
-        {
-          "ticker": "C",
-          "name": "Citigroup Inc.",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.1355
-        },
-        {
-          "ticker": "SCHW",
-          "name": "The Charles Schwab Corporation",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.1355
-        },
-        {
           "ticker": "HSBC",
           "name": "HSBC Holdings plc (ADR)",
           "sector": "Financials",
           "region": "EU",
-          "weight": 0.1355
+          "weight": 0.2667
         },
         {
-          "ticker": "UBS",
-          "name": "UBS Group AG",
-          "sector": "Financials",
-          "region": "EU",
-          "weight": 0.1355
+          "ticker": "SBUX",
+          "name": "Starbucks Corporation",
+          "sector": "Consumer Discretionary",
+          "region": "US",
+          "weight": 0.2667
         },
         {
-          "ticker": "SAN",
-          "name": "Banco Santander S.A. (ADR)",
-          "sector": "Financials",
-          "region": "EU",
-          "weight": 0.1355
+          "ticker": "KLAC",
+          "name": "KLA Corporation",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.1556
+        },
+        {
+          "ticker": "INTC",
+          "name": "Intel Corporation",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.1556
+        },
+        {
+          "ticker": "SONY",
+          "name": "Sony Group Corporation (ADR)",
+          "sector": "Information Technology",
+          "region": "APAC",
+          "weight": 0.1556
         },
         {
           "ticker": "NVDA",
@@ -599,13 +592,6 @@
           "weight": 0
         },
         {
-          "ticker": "SONY",
-          "name": "Sony Group Corporation (ADR)",
-          "sector": "Information Technology",
-          "region": "APAC",
-          "weight": 0
-        },
-        {
           "ticker": "BAC",
           "name": "Bank of America Corporation",
           "sector": "Financials",
@@ -618,19 +604,54 @@
           "sector": "Financials",
           "region": "US",
           "weight": 0
+        },
+        {
+          "ticker": "C",
+          "name": "Citigroup Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0
+        },
+        {
+          "ticker": "SCHW",
+          "name": "The Charles Schwab Corporation",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0
+        },
+        {
+          "ticker": "UBS",
+          "name": "UBS Group AG",
+          "sector": "Financials",
+          "region": "EU",
+          "weight": 0
+        },
+        {
+          "ticker": "SAN",
+          "name": "Banco Santander S.A. (ADR)",
+          "sector": "Financials",
+          "region": "EU",
+          "weight": 0
+        },
+        {
+          "ticker": "NKE",
+          "name": "NIKE Inc.",
+          "sector": "Consumer Discretionary",
+          "region": "US",
+          "weight": 0
         }
       ],
       "stats": {
-        "expected_return": 0.1389,
-        "volatility": 0.367,
-        "sharpe": 0.256,
-        "max_drawdown": -0.734,
-        "beta": 2.04
+        "expected_return": 0.1584,
+        "volatility": 0.2906,
+        "sharpe": 0.39,
+        "max_drawdown": -0.581,
+        "beta": 1.61
       },
       "region_split": {
-        "US": 0.5935,
-        "EU": 0.4065,
-        "APAC": 0,
+        "US": 0.5778,
+        "EU": 0.2667,
+        "APAC": 0.1556,
         "EM": 0
       }
     },
