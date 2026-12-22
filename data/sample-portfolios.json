@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-21",
+    "generated": "2026-12-22",
     "refresh_frequency": "weekly",
     "universe_version": "1.0.0",
     "universe_count": 500,
@@ -674,70 +674,84 @@
           "name": "Apple Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.1602
+          "weight": 0.1516
         },
         {
           "ticker": "MU",
           "name": "Micron Technology Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.1602
-        },
-        {
-          "ticker": "005930.KS",
-          "name": "Samsung Electronics Co. Ltd.",
-          "sector": "Information Technology",
-          "region": "APAC",
-          "weight": 0.1035
-        },
-        {
-          "ticker": "DIS",
-          "name": "The Walt Disney Company",
-          "sector": "Communication Services",
-          "region": "US",
-          "weight": 0.096
-        },
-        {
-          "ticker": "VZ",
-          "name": "Verizon Communications Inc.",
-          "sector": "Communication Services",
-          "region": "US",
-          "weight": 0.096
-        },
-        {
-          "ticker": "TLSNY",
-          "name": "Telia Company AB (ADR)",
-          "sector": "Communication Services",
-          "region": "EU",
-          "weight": 0.096
-        },
-        {
-          "ticker": "PUBGY",
-          "name": "Publicis Groupe SA (ADR)",
-          "sector": "Communication Services",
-          "region": "EU",
-          "weight": 0.096
-        },
-        {
-          "ticker": "VOD",
-          "name": "Vodafone Group Plc (ADR)",
-          "sector": "Communication Services",
-          "region": "EU",
-          "weight": 0.0874
+          "weight": 0.1456
         },
         {
           "ticker": "TXN",
           "name": "Texas Instruments Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0762
+          "weight": 0.1158
+        },
+        {
+          "ticker": "DIS",
+          "name": "The Walt Disney Company",
+          "sector": "Communication Services",
+          "region": "US",
+          "weight": 0.0993
+        },
+        {
+          "ticker": "VZ",
+          "name": "Verizon Communications Inc.",
+          "sector": "Communication Services",
+          "region": "US",
+          "weight": 0.0993
+        },
+        {
+          "ticker": "VOD",
+          "name": "Vodafone Group Plc (ADR)",
+          "sector": "Communication Services",
+          "region": "EU",
+          "weight": 0.0993
+        },
+        {
+          "ticker": "TLSNY",
+          "name": "Telia Company AB (ADR)",
+          "sector": "Communication Services",
+          "region": "EU",
+          "weight": 0.0993
+        },
+        {
+          "ticker": "PUBGY",
+          "name": "Publicis Groupe SA (ADR)",
+          "sector": "Communication Services",
+          "region": "EU",
+          "weight": 0.0902
+        },
+        {
+          "ticker": "005930.KS",
+          "name": "Samsung Electronics Co. Ltd.",
+          "sector": "Information Technology",
+          "region": "APAC",
+          "weight": 0.0842
         },
         {
           "ticker": "SPOT",
           "name": "Spotify Technology S.A.",
           "sector": "Communication Services",
           "region": "EU",
-          "weight": 0.0286
+          "weight": 0.0063
+        },
+        {
+          "ticker": "AMX",
+          "name": "América Móvil S.A.B. de C.V. (ADR)",
+          "sector": "Communication Services",
+          "region": "EM",
+          "weight": 0.0062
+        },
+        {
+          "ticker": "AMD",
+          "name": "Advanced Micro Devices Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.0028
         },
         {
           "ticker": "MSFT",
@@ -794,34 +808,20 @@
           "sector": "Information Technology",
           "region": "US",
           "weight": 0
-        },
-        {
-          "ticker": "AMD",
-          "name": "Advanced Micro Devices Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0
-        },
-        {
-          "ticker": "QCOM",
-          "name": "Qualcomm Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0
         }
       ],
       "stats": {
-        "expected_return": 0.428,
-        "volatility": 0.2229,
-        "sharpe": 1.719,
-        "max_drawdown": -0.446,
-        "beta": 1.24
+        "expected_return": 0.4307,
+        "volatility": 0.2213,
+        "sharpe": 1.743,
+        "max_drawdown": -0.443,
+        "beta": 1.23
       },
       "region_split": {
-        "US": 0.5885,
-        "EU": 0.308,
-        "APAC": 0.1035,
-        "EM": 0
+        "US": 0.6145,
+        "EU": 0.2951,
+        "APAC": 0.0842,
+        "EM": 0.0062
       }
     },
     "healthcare": {
@@ -1008,67 +1008,158 @@
       "min_recommended_tier": 3000,
       "tickers": [
         {
+          "ticker": "D",
+          "name": "Dominion Energy Inc.",
+          "sector": "Utilities",
+          "region": "US",
+          "weight": 0.1465
+        },
+        {
+          "ticker": "REP.MC",
+          "name": "Repsol S.A.",
+          "sector": "Energy",
+          "region": "EU",
+          "weight": 0.1422
+        },
+        {
+          "ticker": "PBR",
+          "name": "Petróleo Brasileiro S.A. (ADR)",
+          "sector": "Energy",
+          "region": "EM",
+          "weight": 0.1422
+        },
+        {
+          "ticker": "2222.SR",
+          "name": "Saudi Arabian Oil Co. (Aramco)",
+          "sector": "Energy",
+          "region": "EM",
+          "weight": 0.1422
+        },
+        {
+          "ticker": "UNP",
+          "name": "Union Pacific Corporation",
+          "sector": "Industrials",
+          "region": "US",
+          "weight": 0.0988
+        },
+        {
+          "ticker": "MMM",
+          "name": "3M Company",
+          "sector": "Industrials",
+          "region": "US",
+          "weight": 0.0988
+        },
+        {
+          "ticker": "VOLV-B.ST",
+          "name": "Volvo AB Class B",
+          "sector": "Industrials",
+          "region": "EU",
+          "weight": 0.0988
+        },
+        {
+          "ticker": "SIE.DE",
+          "name": "Siemens AG",
+          "sector": "Industrials",
+          "region": "EU",
+          "weight": 0.0533
+        },
+        {
+          "ticker": "LMT",
+          "name": "Lockheed Martin Corporation",
+          "sector": "Industrials",
+          "region": "US",
+          "weight": 0.0432
+        },
+        {
+          "ticker": "EMR",
+          "name": "Emerson Electric Co.",
+          "sector": "Industrials",
+          "region": "US",
+          "weight": 0.034
+        },
+        {
+          "ticker": "SHEL",
+          "name": "Shell plc (ADR)",
+          "sector": "Energy",
+          "region": "EU",
+          "weight": 0
+        },
+        {
+          "ticker": "NEE",
+          "name": "NextEra Energy Inc.",
+          "sector": "Utilities",
+          "region": "US",
+          "weight": 0
+        },
+        {
+          "ticker": "DUK",
+          "name": "Duke Energy Corporation",
+          "sector": "Utilities",
+          "region": "US",
+          "weight": 0
+        },
+        {
+          "ticker": "SO",
+          "name": "The Southern Company",
+          "sector": "Utilities",
+          "region": "US",
+          "weight": 0
+        },
+        {
+          "ticker": "EXC",
+          "name": "Exelon Corporation",
+          "sector": "Utilities",
+          "region": "US",
+          "weight": 0
+        },
+        {
+          "ticker": "SRE",
+          "name": "Sempra",
+          "sector": "Utilities",
+          "region": "US",
+          "weight": 0
+        },
+        {
           "ticker": "ETR",
           "name": "Entergy Corporation",
           "sector": "Utilities",
           "region": "US",
-          "weight": 0.2
-        },
-        {
-          "ticker": "AWK",
-          "name": "American Water Works Company Inc.",
-          "sector": "Utilities",
-          "region": "US",
-          "weight": 0.2
+          "weight": 0
         },
         {
           "ticker": "WEC",
           "name": "WEC Energy Group Inc.",
           "sector": "Utilities",
           "region": "US",
-          "weight": 0.2
+          "weight": 0
         },
         {
           "ticker": "NGG",
           "name": "National Grid plc (ADR)",
           "sector": "Utilities",
           "region": "EU",
-          "weight": 0.2
-        },
-        {
-          "ticker": "IBE.MC",
-          "name": "Iberdrola S.A.",
-          "sector": "Utilities",
-          "region": "EU",
-          "weight": 0.2
-        },
-        {
-          "ticker": "XEL",
-          "name": "Xcel Energy Inc.",
-          "sector": "Utilities",
-          "region": "US",
           "weight": 0
         },
         {
-          "ticker": "PEG",
-          "name": "Public Service Enterprise Group Inc.",
-          "sector": "Utilities",
+          "ticker": "CAT",
+          "name": "Caterpillar Inc.",
+          "sector": "Industrials",
           "region": "US",
           "weight": 0
         }
       ],
       "stats": {
-        "expected_return": 0.1986,
-        "volatility": 0.1453,
-        "sharpe": 1.057,
-        "max_drawdown": -0.291,
-        "beta": 0.81
+        "expected_return": 0.3936,
+        "volatility": 0.1482,
+        "sharpe": 2.351,
+        "max_drawdown": -0.296,
+        "beta": 0.82
       },
       "region_split": {
-        "US": 0.6,
-        "EU": 0.4,
+        "US": 0.4212,
+        "EU": 0.2943,
         "APAC": 0,
-        "EM": 0
+        "EM": 0.2845
       }
     },
     "consumer": {
