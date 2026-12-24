@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-23",
+    "generated": "2026-12-24",
     "refresh_frequency": "weekly",
     "universe_version": "1.0.0",
     "universe_count": 500,
@@ -1670,95 +1670,95 @@
       "min_recommended_tier": 5000,
       "tickers": [
         {
-          "ticker": "V",
-          "name": "Visa Inc.",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.1362
-        },
-        {
           "ticker": "PG",
           "name": "The Procter & Gamble Company",
           "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.1362
+          "weight": 0.1435
         },
         {
           "ticker": "IBE.MC",
           "name": "Iberdrola S.A.",
           "sector": "Utilities",
           "region": "EU",
-          "weight": 0.1362
+          "weight": 0.1435
         },
         {
-          "ticker": "AAPL",
-          "name": "Apple Inc.",
-          "sector": "Information Technology",
+          "ticker": "V",
+          "name": "Visa Inc.",
+          "sector": "Financials",
           "region": "US",
-          "weight": 0.0962
+          "weight": 0.1195
         },
         {
-          "ticker": "XOM",
-          "name": "Exxon Mobil Corporation",
-          "sector": "Energy",
+          "ticker": "BRK-B",
+          "name": "Berkshire Hathaway Inc. Class B",
+          "sector": "Financials",
           "region": "US",
-          "weight": 0.0855
+          "weight": 0.1195
         },
         {
           "ticker": "2222.SR",
           "name": "Saudi Arabian Oil Co. (Aramco)",
           "sector": "Energy",
           "region": "EM",
-          "weight": 0.0855
-        },
-        {
-          "ticker": "COST",
-          "name": "Costco Wholesale Corporation",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0826
-        },
-        {
-          "ticker": "005930.KS",
-          "name": "Samsung Electronics Co. Ltd.",
-          "sector": "Information Technology",
-          "region": "APAC",
-          "weight": 0.0665
-        },
-        {
-          "ticker": "LLY",
-          "name": "Eli Lilly and Company",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0.0634
+          "weight": 0.0888
         },
         {
           "ticker": "SHEL",
           "name": "Shell plc (ADR)",
           "sector": "Energy",
           "region": "EU",
-          "weight": 0.0559
+          "weight": 0.0794
+        },
+        {
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.0791
+        },
+        {
+          "ticker": "XOM",
+          "name": "Exxon Mobil Corporation",
+          "sector": "Energy",
+          "region": "US",
+          "weight": 0.0709
+        },
+        {
+          "ticker": "005930.KS",
+          "name": "Samsung Electronics Co. Ltd.",
+          "sector": "Information Technology",
+          "region": "APAC",
+          "weight": 0.0622
         },
         {
           "ticker": "AVGO",
           "name": "Broadcom Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0348
+          "weight": 0.0359
+        },
+        {
+          "ticker": "LLY",
+          "name": "Eli Lilly and Company",
+          "sector": "Health Care",
+          "region": "US",
+          "weight": 0.0289
+        },
+        {
+          "ticker": "COST",
+          "name": "Costco Wholesale Corporation",
+          "sector": "Consumer Staples",
+          "region": "US",
+          "weight": 0.0279
         },
         {
           "ticker": "AMZN",
           "name": "Amazon.com Inc.",
           "sector": "Consumer Discretionary",
           "region": "US",
-          "weight": 0.0156
-        },
-        {
-          "ticker": "TSM",
-          "name": "Taiwan Semiconductor Mfg. (ADR)",
-          "sector": "Information Technology",
-          "region": "APAC",
-          "weight": 0.0055
+          "weight": 0.0009
         },
         {
           "ticker": "MSFT",
@@ -1772,6 +1772,13 @@
           "name": "NVIDIA Corporation",
           "sector": "Information Technology",
           "region": "US",
+          "weight": 0
+        },
+        {
+          "ticker": "TSM",
+          "name": "Taiwan Semiconductor Mfg. (ADR)",
+          "sector": "Information Technology",
+          "region": "APAC",
           "weight": 0
         },
         {
@@ -1801,27 +1808,20 @@
           "sector": "Financials",
           "region": "US",
           "weight": 0
-        },
-        {
-          "ticker": "BRK-B",
-          "name": "Berkshire Hathaway Inc. Class B",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0
         }
       ],
       "stats": {
-        "expected_return": 0.3165,
-        "volatility": 0.105,
-        "sharpe": 2.586,
-        "max_drawdown": -0.21,
-        "beta": 0.58
+        "expected_return": 0.3431,
+        "volatility": 0.1019,
+        "sharpe": 2.926,
+        "max_drawdown": -0.204,
+        "beta": 0.57
       },
       "region_split": {
-        "US": 0.6505,
-        "EU": 0.1921,
-        "APAC": 0.0719,
-        "EM": 0.0855
+        "US": 0.6262,
+        "EU": 0.2229,
+        "APAC": 0.0622,
+        "EM": 0.0888
       }
     },
     "value": {
@@ -1843,152 +1843,152 @@
           "name": "The Coca-Cola Company",
           "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.1373
+          "weight": 0.132
         },
         {
           "ticker": "CB",
           "name": "Chubb Limited",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.1062
+          "weight": 0.1107
         },
         {
           "ticker": "TD",
           "name": "Toronto-Dominion Bank",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.1062
+          "weight": 0.1107
         },
         {
-          "ticker": "EOG",
-          "name": "EOG Resources Inc.",
+          "ticker": "WMB",
+          "name": "The Williams Companies Inc.",
           "sector": "Energy",
           "region": "US",
-          "weight": 0.088
+          "weight": 0.0953
         },
         {
-          "ticker": "CVX",
-          "name": "Chevron Corporation",
+          "ticker": "REP.MC",
+          "name": "Repsol S.A.",
           "sector": "Energy",
-          "region": "US",
-          "weight": 0.0685
+          "region": "EU",
+          "weight": 0.0708
         },
         {
           "ticker": "HSY",
           "name": "The Hershey Company",
           "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.0673
+          "weight": 0.0664
         },
         {
-          "ticker": "UBS",
-          "name": "UBS Group AG",
-          "sector": "Financials",
-          "region": "EU",
-          "weight": 0.0638
-        },
-        {
-          "ticker": "CF",
-          "name": "CF Industries Holdings Inc.",
-          "sector": "Materials",
+          "ticker": "EOG",
+          "name": "EOG Resources Inc.",
+          "sector": "Energy",
           "region": "US",
-          "weight": 0.0495
-        },
-        {
-          "ticker": "DD",
-          "name": "DuPont de Nemours Inc.",
-          "sector": "Materials",
-          "region": "US",
-          "weight": 0.0473
-        },
-        {
-          "ticker": "GS",
-          "name": "The Goldman Sachs Group Inc.",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.0433
-        },
-        {
-          "ticker": "KMB",
-          "name": "Kimberly-Clark Corporation",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.034
-        },
-        {
-          "ticker": "SCHW",
-          "name": "The Charles Schwab Corporation",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.0338
+          "weight": 0.0565
         },
         {
           "ticker": "UL",
           "name": "Unilever PLC (ADR)",
           "sector": "Consumer Staples",
           "region": "EU",
-          "weight": 0.0319
+          "weight": 0.0538
+        },
+        {
+          "ticker": "UBS",
+          "name": "UBS Group AG",
+          "sector": "Financials",
+          "region": "EU",
+          "weight": 0.0455
         },
         {
           "ticker": "APD",
           "name": "Air Products and Chemicals Inc.",
           "sector": "Materials",
           "region": "US",
-          "weight": 0.0288
+          "weight": 0.0367
         },
         {
-          "ticker": "MO",
-          "name": "Altria Group Inc.",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0253
-        },
-        {
-          "ticker": "AXP",
-          "name": "American Express Company",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.0167
-        },
-        {
-          "ticker": "ALB",
-          "name": "Albemarle Corporation",
+          "ticker": "DD",
+          "name": "DuPont de Nemours Inc.",
           "sector": "Materials",
           "region": "US",
-          "weight": 0.0142
+          "weight": 0.0333
         },
         {
-          "ticker": "MS",
-          "name": "Morgan Stanley",
+          "ticker": "SCHW",
+          "name": "The Charles Schwab Corporation",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.0141
+          "weight": 0.0306
         },
         {
-          "ticker": "RIO",
-          "name": "Rio Tinto Group (ADR)",
-          "sector": "Materials",
-          "region": "EU",
-          "weight": 0.0136
+          "ticker": "GS",
+          "name": "The Goldman Sachs Group Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0289
         },
         {
           "ticker": "KR",
           "name": "The Kroger Co.",
           "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.0103
+          "weight": 0.0268
+        },
+        {
+          "ticker": "SPGI",
+          "name": "S&P Global Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0219
+        },
+        {
+          "ticker": "ALB",
+          "name": "Albemarle Corporation",
+          "sector": "Materials",
+          "region": "US",
+          "weight": 0.0201
+        },
+        {
+          "ticker": "OXY",
+          "name": "Occidental Petroleum Corporation",
+          "sector": "Energy",
+          "region": "US",
+          "weight": 0.0185
+        },
+        {
+          "ticker": "MS",
+          "name": "Morgan Stanley",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0149
+        },
+        {
+          "ticker": "AXP",
+          "name": "American Express Company",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0139
+        },
+        {
+          "ticker": "RIO",
+          "name": "Rio Tinto Group (ADR)",
+          "sector": "Materials",
+          "region": "EU",
+          "weight": 0.0127
         }
       ],
       "stats": {
-        "expected_return": 0.1315,
-        "volatility": 0.1029,
-        "sharpe": 0.841,
-        "max_drawdown": -0.206,
+        "expected_return": 0.1686,
+        "volatility": 0.1023,
+        "sharpe": 1.208,
+        "max_drawdown": -0.205,
         "beta": 0.57
       },
       "region_split": {
-        "US": 0.8908,
-        "EU": 0.1092,
+        "US": 0.8173,
+        "EU": 0.1827,
         "APAC": 0,
         "EM": 0
       }
