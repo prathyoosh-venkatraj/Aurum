@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated": "2026-12-25",
+    "generated": "2026-12-28",
     "refresh_frequency": "weekly",
     "universe_version": "1.0.0",
     "universe_count": 500,
@@ -26,91 +26,91 @@
           "name": "Johnson & Johnson",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.129
+          "weight": 0.1278
         },
         {
           "ticker": "ABBV",
           "name": "AbbVie Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.129
+          "weight": 0.1278
         },
         {
           "ticker": "V",
           "name": "Visa Inc.",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.1076
+          "weight": 0.1089
         },
         {
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway Inc. Class B",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.1076
+          "weight": 0.1089
         },
         {
           "ticker": "CB",
           "name": "Chubb Limited",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.1076
-        },
-        {
-          "ticker": "AAPL",
-          "name": "Apple Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0.0852
+          "weight": 0.1089
         },
         {
           "ticker": "AMGN",
           "name": "Amgen Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.0757
+          "weight": 0.0896
+        },
+        {
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.0763
         },
         {
           "ticker": "MU",
           "name": "Micron Technology Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0734
-        },
-        {
-          "ticker": "ICE",
-          "name": "Intercontinental Exchange Inc.",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.0532
+          "weight": 0.0659
         },
         {
           "ticker": "005930.KS",
           "name": "Samsung Electronics Co. Ltd.",
           "sector": "Information Technology",
           "region": "APAC",
-          "weight": 0.0492
+          "weight": 0.047
+        },
+        {
+          "ticker": "ICE",
+          "name": "Intercontinental Exchange Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0459
         },
         {
           "ticker": "AMD",
           "name": "Advanced Micro Devices Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0376
+          "weight": 0.0413
         },
         {
           "ticker": "TXN",
           "name": "Texas Instruments Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0331
+          "weight": 0.0409
         },
         {
           "ticker": "MRK",
           "name": "Merck & Co. Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.0118
+          "weight": 0.0109
         },
         {
           "ticker": "MSFT",
@@ -163,16 +163,16 @@
         }
       ],
       "stats": {
-        "expected_return": 0.3493,
-        "volatility": 0.1394,
-        "sharpe": 2.183,
-        "max_drawdown": -0.279,
-        "beta": 0.77
+        "expected_return": 0.3477,
+        "volatility": 0.1401,
+        "sharpe": 2.161,
+        "max_drawdown": -0.28,
+        "beta": 0.78
       },
       "region_split": {
-        "US": 0.9508,
+        "US": 0.953,
         "EU": 0,
-        "APAC": 0.0492,
+        "APAC": 0.047,
         "EM": 0
       }
     },
@@ -191,120 +191,120 @@
       "min_recommended_tier": 2000,
       "tickers": [
         {
-          "ticker": "O",
-          "name": "Realty Income Corporation",
-          "sector": "Real Estate",
+          "ticker": "KO",
+          "name": "The Coca-Cola Company",
+          "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.1291
+          "weight": 0.12
         },
         {
           "ticker": "COST",
           "name": "Costco Wholesale Corporation",
           "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.1196
+          "weight": 0.12
         },
         {
-          "ticker": "GOOGL",
-          "name": "Alphabet Inc. Class A",
-          "sector": "Communication Services",
+          "ticker": "EQIX",
+          "name": "Equinix Inc.",
+          "sector": "Real Estate",
           "region": "US",
-          "weight": 0.1179
+          "weight": 0.12
+        },
+        {
+          "ticker": "O",
+          "name": "Realty Income Corporation",
+          "sector": "Real Estate",
+          "region": "US",
+          "weight": 0.12
         },
         {
           "ticker": "PFE",
           "name": "Pfizer Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1151
+          "weight": 0.0997
         },
         {
           "ticker": "TMO",
           "name": "Thermo Fisher Scientific Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1151
+          "weight": 0.0988
         },
         {
-          "ticker": "NSRGY",
-          "name": "Nestlé S.A. (OTC ADR)",
-          "sector": "Consumer Staples",
-          "region": "EU",
-          "weight": 0.1057
+          "ticker": "TTWO",
+          "name": "Take-Two Interactive Software Inc.",
+          "sector": "Communication Services",
+          "region": "US",
+          "weight": 0.064
+        },
+        {
+          "ticker": "TCEHY",
+          "name": "Tencent Holdings Ltd. (OTC ADR)",
+          "sector": "Communication Services",
+          "region": "APAC",
+          "weight": 0.0638
+        },
+        {
+          "ticker": "T",
+          "name": "AT&T Inc.",
+          "sector": "Communication Services",
+          "region": "US",
+          "weight": 0.0622
         },
         {
           "ticker": "MO",
           "name": "Altria Group Inc.",
           "sector": "Consumer Staples",
           "region": "US",
-          "weight": 0.053
-        },
-        {
-          "ticker": "PG",
-          "name": "The Procter & Gamble Company",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0507
-        },
-        {
-          "ticker": "JNJ",
-          "name": "Johnson & Johnson",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0.0488
+          "weight": 0.0373
         },
         {
           "ticker": "UNH",
           "name": "UnitedHealth Group Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.0485
+          "weight": 0.0288
+        },
+        {
+          "ticker": "PLD",
+          "name": "Prologis Inc.",
+          "sector": "Real Estate",
+          "region": "US",
+          "weight": 0.0264
+        },
+        {
+          "ticker": "SPG",
+          "name": "Simon Property Group Inc.",
+          "sector": "Real Estate",
+          "region": "US",
+          "weight": 0.0233
+        },
+        {
+          "ticker": "JNJ",
+          "name": "Johnson & Johnson",
+          "sector": "Health Care",
+          "region": "US",
+          "weight": 0.0116
         },
         {
           "ticker": "BSX",
           "name": "Boston Scientific Corporation",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.0296
-        },
-        {
-          "ticker": "KR",
-          "name": "The Kroger Co.",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0199
-        },
-        {
-          "ticker": "ABBV",
-          "name": "AbbVie Inc.",
-          "sector": "Health Care",
-          "region": "US",
-          "weight": 0.0194
-        },
-        {
-          "ticker": "HSY",
-          "name": "The Hershey Company",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0118
-        },
-        {
-          "ticker": "MDLZ",
-          "name": "Mondelez International Inc.",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0116
-        },
-        {
-          "ticker": "PM",
-          "name": "Philip Morris International Inc.",
-          "sector": "Consumer Staples",
-          "region": "US",
-          "weight": 0.0042
+          "weight": 0.004
         },
         {
           "ticker": "LLY",
           "name": "Eli Lilly and Company",
+          "sector": "Health Care",
+          "region": "US",
+          "weight": 0
+        },
+        {
+          "ticker": "ABBV",
+          "name": "AbbVie Inc.",
           "sector": "Health Care",
           "region": "US",
           "weight": 0
@@ -332,16 +332,16 @@
         }
       ],
       "stats": {
-        "expected_return": 0.1162,
-        "volatility": 0.1228,
-        "sharpe": 0.58,
-        "max_drawdown": -0.246,
-        "beta": 0.68
+        "expected_return": 0.1384,
+        "volatility": 0.1096,
+        "sharpe": 0.852,
+        "max_drawdown": -0.219,
+        "beta": 0.61
       },
       "region_split": {
-        "US": 0.8943,
-        "EU": 0.1057,
-        "APAC": 0,
+        "US": 0.9362,
+        "EU": 0,
+        "APAC": 0.0638,
         "EM": 0
       }
     },
@@ -364,91 +364,91 @@
           "name": "Johnson & Johnson",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1245
+          "weight": 0.1196
         },
         {
           "ticker": "ABBV",
           "name": "AbbVie Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.1245
-        },
-        {
-          "ticker": "AAPL",
-          "name": "Apple Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0.102
+          "weight": 0.1196
         },
         {
           "ticker": "V",
           "name": "Visa Inc.",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.0954
+          "weight": 0.0974
         },
         {
           "ticker": "BRK-B",
           "name": "Berkshire Hathaway Inc. Class B",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.0954
+          "weight": 0.0974
         },
         {
           "ticker": "CB",
           "name": "Chubb Limited",
           "sector": "Financials",
           "region": "US",
-          "weight": 0.0954
+          "weight": 0.0974
         },
         {
-          "ticker": "MU",
-          "name": "Micron Technology Inc.",
+          "ticker": "AAPL",
+          "name": "Apple Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0878
+          "weight": 0.0937
         },
         {
           "ticker": "AMGN",
           "name": "Amgen Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.073
+          "weight": 0.0839
+        },
+        {
+          "ticker": "MU",
+          "name": "Micron Technology Inc.",
+          "sector": "Information Technology",
+          "region": "US",
+          "weight": 0.081
         },
         {
           "ticker": "005930.KS",
           "name": "Samsung Electronics Co. Ltd.",
           "sector": "Information Technology",
           "region": "APAC",
-          "weight": 0.0589
-        },
-        {
-          "ticker": "ICE",
-          "name": "Intercontinental Exchange Inc.",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0.0472
+          "weight": 0.0577
         },
         {
           "ticker": "AMD",
           "name": "Advanced Micro Devices Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.045
+          "weight": 0.0508
         },
         {
           "ticker": "TXN",
           "name": "Texas Instruments Inc.",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.0396
+          "weight": 0.0502
+        },
+        {
+          "ticker": "ICE",
+          "name": "Intercontinental Exchange Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.0411
         },
         {
           "ticker": "MRK",
           "name": "Merck & Co. Inc.",
           "sector": "Health Care",
           "region": "US",
-          "weight": 0.0114
+          "weight": 0.0102
         },
         {
           "ticker": "MSFT",
@@ -501,16 +501,16 @@
         }
       ],
       "stats": {
-        "expected_return": 0.3718,
-        "volatility": 0.1537,
-        "sharpe": 2.126,
-        "max_drawdown": -0.307,
-        "beta": 0.85
+        "expected_return": 0.3715,
+        "volatility": 0.1556,
+        "sharpe": 2.098,
+        "max_drawdown": -0.311,
+        "beta": 0.86
       },
       "region_split": {
-        "US": 0.9411,
+        "US": 0.9423,
         "EU": 0,
-        "APAC": 0.0589,
+        "APAC": 0.0577,
         "EM": 0
       }
     },
@@ -529,39 +529,46 @@
       "min_recommended_tier": 1000,
       "tickers": [
         {
-          "ticker": "SBUX",
-          "name": "Starbucks Corporation",
-          "sector": "Consumer Discretionary",
+          "ticker": "KLAC",
+          "name": "KLA Corporation",
+          "sector": "Information Technology",
           "region": "US",
-          "weight": 0.2222
+          "weight": 0.1667
         },
         {
           "ticker": "INTC",
           "name": "Intel Corporation",
           "sector": "Information Technology",
           "region": "US",
-          "weight": 0.1944
+          "weight": 0.1667
         },
         {
           "ticker": "SONY",
           "name": "Sony Group Corporation (ADR)",
           "sector": "Information Technology",
           "region": "APAC",
-          "weight": 0.1944
+          "weight": 0.1667
+        },
+        {
+          "ticker": "C",
+          "name": "Citigroup Inc.",
+          "sector": "Financials",
+          "region": "US",
+          "weight": 0.1667
         },
         {
           "ticker": "HSBC",
           "name": "HSBC Holdings plc (ADR)",
           "sector": "Financials",
           "region": "EU",
-          "weight": 0.1944
+          "weight": 0.1667
         },
         {
-          "ticker": "TD",
-          "name": "Toronto-Dominion Bank",
+          "ticker": "UBS",
+          "name": "UBS Group AG",
           "sector": "Financials",
-          "region": "US",
-          "weight": 0.1944
+          "region": "EU",
+          "weight": 0.1667
         },
         {
           "ticker": "NVDA",
@@ -580,13 +587,6 @@
         {
           "ticker": "NOW",
           "name": "ServiceNow Inc.",
-          "sector": "Information Technology",
-          "region": "US",
-          "weight": 0
-        },
-        {
-          "ticker": "KLAC",
-          "name": "KLA Corporation",
           "sector": "Information Technology",
           "region": "US",
           "weight": 0
@@ -613,13 +613,6 @@
           "weight": 0
         },
         {
-          "ticker": "C",
-          "name": "Citigroup Inc.",
-          "sector": "Financials",
-          "region": "US",
-          "weight": 0
-        },
-        {
           "ticker": "SCHW",
           "name": "The Charles Schwab Corporation",
           "sector": "Financials",
@@ -627,45 +620,24 @@
           "weight": 0
         },
         {
-          "ticker": "UBS",
-          "name": "UBS Group AG",
+          "ticker": "DB",
+          "name": "Deutsche Bank AG (ADR)",
           "sector": "Financials",
           "region": "EU",
-          "weight": 0
-        },
-        {
-          "ticker": "SAN",
-          "name": "Banco Santander S.A. (ADR)",
-          "sector": "Financials",
-          "region": "EU",
-          "weight": 0
-        },
-        {
-          "ticker": "NKE",
-          "name": "NIKE Inc.",
-          "sector": "Consumer Discretionary",
-          "region": "US",
-          "weight": 0
-        },
-        {
-          "ticker": "ORLY",
-          "name": "O'Reilly Automotive Inc.",
-          "sector": "Consumer Discretionary",
-          "region": "US",
           "weight": 0
         }
       ],
       "stats": {
-        "expected_return": 0.1905,
-        "volatility": 0.2445,
-        "sharpe": 0.595,
-        "max_drawdown": -0.489,
-        "beta": 1.36
+        "expected_return": 0.0881,
+        "volatility": 0.3175,
+        "sharpe": 0.136,
+        "max_drawdown": -0.635,
+        "beta": 1.76
       },
       "region_split": {
-        "US": 0.6111,
-        "EU": 0.1944,
-        "APAC": 0.1944,
+        "US": 0.5,
+        "EU": 0.3333,
+        "APAC": 0.1667,
         "EM": 0
       }
     },
